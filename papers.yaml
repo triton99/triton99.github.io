@@ -2,6 +2,7 @@ papers:
   - name: focusflow
     title:
       name: 'Training-Free 3D Editing via Feature-Divergence Localization and Trajectory Correction'
+      link: 'https://arxiv.org/abs/2611.29165'
     authors:
       - me: true
       - name: Siwoo Lim
@@ -15,17 +16,18 @@ papers:
       badge: 'NeurIPS'
       year: '2026'
     description: >-
-      Modifying 3D assets requires enacting targeted structural transformations while strictly preserving the geometric identity of unedited
-      regions. While recent probability flow models enable training-free editing, bounding these modifications within a high-dimensional latent
-      space presents severe mathematical challenges. Current inversion-free trajectories rely on global velocity updates, which consistently
-      result in spatial bleed into preserved structures and induce trajectory under-commitment, causing edits to stall mid-path. To resolve these
-      dual failures, we introduce FocusFlow, a segmentation-free framework that structures the integration trajectory into two disjoint phases.
-      During early coarse structure formation, FocusFlow applies Feature-Divergence Localization (FDL) to spatially gate the velocity field using
-      intrinsic cross-attention. During late-stage fine-detail refinement, Reference-Guided Generation (RGG) drives topological convergence by
-      pulling the trajectory toward an explicit clean-latent target. By providing stable, localized geometric control without manual spatial
-      annotations, this phase-scheduled approach removes significant technical barriers to the precise modification of synthetic 3D media.
+      Modifying 3D assets requires enacting targeted structural transformations while strictly preserving the geometric identity of unedited regions. While
+      recent probability flow models enable training-free editing, bounding these modifications within a high-dimensional latent space presents severe
+      mathematical challenges. Current inversion-free trajectories rely on global velocity updates, which often cause spatial bleed into preserved
+      structures and induce trajectory under-commitment, causing edits to stall mid-path. To resolve these dual failures, we introduce FocusFlow, a
+      segmentation-free framework that structures the integration trajectory into two disjoint phases. During early coarse structure formation, FocusFlow
+      applies Feature-Divergence Localization (FDL) to spatially gate the velocity field using intrinsic cross-attention. Once coarse structure has formed,
+      FocusFlow applies Reference Generation Guidance (RGG), a trajectory-correction term that drives convergence to the target shape by pulling the
+      trajectory toward an explicit clean-latent target. By providing stable, localized geometric control without manual spatial annotations, this phase-
+      scheduled approach lowers technical barriers to the modification of synthetic 3D media.
     links:
-      - name: paper
+      - name: arXiv
+        href: 'https://arxiv.org/abs/2611.29165'
     img2: false
     nogif: true
     highlighted: true
@@ -33,6 +35,7 @@ papers:
   - name: pgpg
     title:
       name: 'Progress-Guided Preference Generation for Aligning Generative Control Policies'
+      link: 'https://arxiv.org/abs/2610.25692'
     authors:
       - name: Tung Minh Luu
         href: 'https://tungluu94.github.io/'
@@ -64,7 +67,8 @@ papers:
       standard supervised fine-tuning baselines. Moreover, our conceptually simple framework is broadly applicable across multiple classes of
       generative policies, demonstrating strong versatility when integrated with both diffusion and flow-matching policies.
     links:
-      - name: openreview
+      - name: arXiv
+        href: 'https://arxiv.org/abs/2610.25692'
     img2: false
     nogif: true
     highlighted: true
@@ -72,7 +76,7 @@ papers:
   - name: iuface
     title:
       name: 'Expressively Controllable Talking Face Generation via Identity-Aware AU Conditioning and Neutral-Reference Debiasing'
-      link: 'https://drive.google.com/file/d/1W0VlVIEpwD6KDqkARM4LOIZC0q3CPizb/view?usp=sharing'
+      link: 'https://arxiv.org/abs/2611.39332'
     authors:
       - me: true
       - name: Chang D. Yoo
@@ -82,16 +86,16 @@ papers:
       badge: 'ICML-W'
       year: '2026'
     description: >-
-      Precise control over expressive dynamics in audio-driven talking face generation remains challenging due to a lack of granular control signals. 
-      Existing methods typically rely on coarse categorical emotion labels applied across an entire video, resulting in rigid, 
-      unchanging facial poses that lack temporal diversity. To address this, we propose IUFace, a framework that utilizes Action Units (AUs) as a continuous, 
-      multimodal conditioning signal for anatomically grounded, frame-level expression control. To ensure these movements translate naturally across diverse subjects, 
-      we introduce Identity-Aware AU Conditioning to personalize AU activations based on specific facial structures. 
-      Furthermore, our Neutral-Reference Debiasing paradigm explicitly decouples static identity from dynamic expression during training, 
-      effectively eliminating expression leakage and reference-pose tethering. 
+      Precise control over expressive dynamics in audio-driven talking face generation remains challenging due to a lack of granular control signals.
+      Existing methods typically rely on coarse categorical emotion labels applied across an entire video, resulting in rigid, unchanging facial poses that
+      lack temporal diversity. To address this, we propose IUFace, a framework that utilizes Action Units (AUs) as a continuous, multimodal conditioning
+      signal for anatomically grounded, frame-level expression control. To ensure these movements translate naturally across diverse subjects, we introduce
+      Identity-Aware AU Conditioning to personalize AU activations based on specific facial structures. Furthermore, our Neutral-Reference Debiasing
+      paradigm explicitly decouples static identity from dynamic expression during training, effectively eliminating expression leakage and reference-pose
+      tethering.
     links:
-      - name: paper
-        href: 'https://drive.google.com/file/d/1W0VlVIEpwD6KDqkARM4LOIZC0q3CPizb/view?usp=sharing'
+      - name: arXiv
+        href: 'https://arxiv.org/abs/2611.39332'
     img2: false
     nogif: true
     highlighted: false
